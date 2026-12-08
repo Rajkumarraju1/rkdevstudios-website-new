@@ -92,7 +92,7 @@ export default function Home() {
             className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto"
           >
             <a
-              href="#medisave"
+              href="#products"
               className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-550 text-xs font-bold text-white transition-all shadow-md shadow-blue-550/10 active:scale-[0.98]"
             >
               Explore Products
@@ -135,6 +135,7 @@ export default function Home() {
       </section>
 
       {/* 2. Flagship Showcase: MediSave */}
+      <div id="products" className="w-full scroll-mt-16" />
       <section id="medisave" className="w-full py-16 border-b border-[#1f1f27] bg-[#0c0c10] flex flex-col items-center">
         <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12">
           
@@ -521,7 +522,7 @@ export default function Home() {
               
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a
-                  href="#medisave"
+                  href="#products"
                   className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-550 text-xs font-bold text-white transition-all shadow-md shadow-blue-550/10 active:scale-[0.98]"
                 >
                   View Products

@@ -16,7 +16,7 @@ export default function TermsOfService() {
             Terms of Service
           </h1>
           <p className="text-xs text-zinc-555">
-            Effective Date: June 13, 2026
+            Effective Date: December 2026
           </p>
         </div>
 
@@ -35,7 +35,7 @@ export default function TermsOfService() {
               2. Medical Disclaimer (MediSave)
             </h2>
             <p>
-              RK Dev Studios provides **MediSave** as an informational, schedule-organization utility.
+              RK Dev Studios provides <strong>MediSave</strong> as an informational, schedule-organization utility.
             </p>
             <ul className="list-disc pl-5 space-y-1.5">
               <li>RK Dev Studios is not a licensed healthcare provider, medical professional, or clinical decision support system.</li>
@@ -67,9 +67,9 @@ export default function TermsOfService() {
               <p className="font-bold text-white text-xs mb-1">RK Dev Studios</p>
               <p>Nellore, Andhra Pradesh – 524002</p>
               <p>India</p>
-              <p className="pt-1">Email: <a href="mailto:rajkumarraju60433@gmail.com" className="text-blue-400 hover:underline">rajkumarraju60433@gmail.com</a></p>
-              <p>Website: <a href="https://rkdevstudios.mywebutils.online" target="_blank" rel="noreferrer" className="text-blue-400 hover:underline">https://rkdevstudios.mywebutils.online</a></p>
-              <p>Support: <a href="https://rkdevstudios.mywebutils.online/support" target="_blank" rel="noreferrer" className="text-blue-400 hover:underline">https://rkdevstudios.mywebutils.online/support</a></p>
+              <p className="pt-1">Email: <a href="mailto:rkdevstudios.apps@gmail.com" className="text-blue-400 hover:underline">rkdevstudios.apps@gmail.com</a></p>
+              <p>Website: <a href="https://rkdevstudios.com" target="_blank" rel="noreferrer" className="text-blue-400 hover:underline">https://rkdevstudios.com</a></p>
+              <p>Support: <a href="https://rkdevstudios.com/support" target="_blank" rel="noreferrer" className="text-blue-400 hover:underline">https://rkdevstudios.com/support</a></p>
             </div>
           </section>
 

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "RK Dev Studios",
   description: "Building secure, reliable software products for healthcare, productivity, and digital experiences.",
   keywords: ["RK Dev Studios", "MediSave", "Orbit Music", "SubScan", "Software Organization"],
-  metadataBase: new URL("https://rkdevstudios.mywebutils.online"),
+  metadataBase: new URL("https://rkdevstudios.com"),
   icons: {
     icon: "/rk-logo.png",
     shortcut: "/rk-logo.png",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "RK Dev Studios",
     description: "Building secure, reliable software products for healthcare, productivity, and digital experiences.",
-    url: "https://rkdevstudios.mywebutils.online",
+    url: "https://rkdevstudios.com",
     siteName: "RK Dev Studios",
     locale: "en_US",
     type: "website",
