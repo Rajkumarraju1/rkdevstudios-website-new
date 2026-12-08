@@ -22,7 +22,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-xs text-zinc-400 max-w-xs leading-relaxed">
-              RK Dev Studios develops secure software products for healthcare, music, productivity, and subscription management. Our applications are designed around privacy, reliability, and long-term user trust.
+              RK Dev Studios develops secure software products for healthcare, music, and productivity. Our applications are designed around privacy, reliability, and long-term user trust.
             </p>
           </div>
 
@@ -38,11 +38,6 @@ export default function Footer() {
               <li>
                 <Link href="/products/orbit-music" className="text-xs text-zinc-400 hover:text-white transition-colors">
                   Orbit Music
-                </Link>
-              </li>
-              <li>
-                <Link href="/products/subscan" className="text-xs text-zinc-400 hover:text-white transition-colors">
-                  SubScan
                 </Link>
               </li>
             </ul>

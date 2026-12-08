@@ -26,7 +26,7 @@ export default function TermsOfService() {
           <section className="space-y-3">
             <h2 className="text-base font-bold text-white tracking-tight">1. Acceptance of Terms</h2>
             <p>
-              By accessing, installing, or interacting with any software services and mobile applications published by <strong>RK Dev Studios</strong> (including <strong>MediSave</strong>, <strong>Orbit Music</strong>, and <strong>SubScan</strong>), you agree to comply with and be bound by these Terms of Service.
+              By accessing, installing, or interacting with any software services and mobile applications published by <strong>RK Dev Studios</strong> (including <strong>MediSave</strong> and <strong>Orbit Music</strong>), you agree to comply with and be bound by these Terms of Service.
             </p>
           </section>
 

@@ -37,11 +37,6 @@ export default function About() {
       event: "Released Orbit Music on the Google Play Store as our premier high-performance audio engine." 
     },
     { 
-      year: "2026 Q3", 
-      title: "SubScan Beta Lifecycle",
-      event: "Initiated private closed testing for SubScan, mapping expenditures, expense thresholds, and renewal timers." 
-    },
-    { 
       year: "2026 Q4 (Planned)", 
       title: "MediSave Core Implementation",
       event: "Finalize offline-first Room synchronization schemas for MediSave, our flagship digital health coordinator." 
@@ -77,7 +72,7 @@ export default function About() {
           
           <div className="lg:col-span-7 space-y-6 text-sm text-zinc-400 leading-relaxed">
             <p>
-              At RK Dev Studios, we believe digital applications should operate as utilities rather than vectors for unsolicited telemetries. Whether it is tracking medication intervals in <strong>MediSave</strong>, curating audio files in <strong>Orbit Music</strong>, or cataloging monthly billing schedules in <strong>SubScan</strong>, we build with local data isolation at the core.
+              At RK Dev Studios, we believe digital applications should operate as utilities rather than vectors for unsolicited telemetries. Whether it is tracking medication intervals in <strong>MediSave</strong> or curating audio files in <strong>Orbit Music</strong>, we build with local data isolation at the core.
             </p>
             <p>
               By utilizing native system tools (such as Android’s AlarmManager, Jetpack Room, and local background synchronization tasks), we guarantee applications run optimally with minimal resource overhead and absolute data privacy. Cloud integrations are strictly opt-in and validated with end-to-end access rules.

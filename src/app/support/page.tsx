@@ -159,7 +159,6 @@ export default function Support() {
                 >
                   <option value="medisave">MediSave Medication reminder</option>
                   <option value="orbit">Orbit Music streaming</option>
-                  <option value="subscan">SubScan subscription manager</option>
                   <option value="general">General organizational query</option>
                 </select>
               </div>

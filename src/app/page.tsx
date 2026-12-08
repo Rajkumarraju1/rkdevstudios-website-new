@@ -38,7 +38,6 @@ function CountUp({ end, duration = 1.5, suffix = "" }: { end: number; duration?:
 export default function Home() {
   const [orbitScreen, setOrbitScreen] = useState("solar");
   const [medisaveScreen, setMedisaveScreen] = useState("dashboard");
-  const [subscanScreen, setSubscanScreen] = useState("welcome");
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -119,7 +118,7 @@ export default function Home() {
             </div>
             <div className="space-y-1">
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
-                <CountUp end={3} duration={0.8} suffix=" Products" />
+                <CountUp end={2} duration={0.8} suffix=" Products" />
               </h3>
               <p className="text-[10px] uppercase font-bold tracking-wider text-zinc-500">In Lifecycle</p>
             </div>
@@ -329,109 +328,6 @@ export default function Home() {
                     onClick={() => setOrbitScreen(tab.id)}
                     type="button"
                     className={`px-3 py-1 rounded transition-colors ${orbitScreen === tab.id ? "bg-blue-600 text-white" : "text-zinc-400 hover:text-zinc-200"}`}
-                  >
-                    {tab.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-          </motion.div>
-
-        </div>
-      </section>
-
-      {/* 4. Beta Testing: SubScan */}
-      <section id="subscan" className="w-full py-16 border-b border-[#1f1f27] bg-[#0c0c10]/20 flex flex-col items-center">
-        <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12">
-          
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"
-          >
-            {/* Text description (5 cols) */}
-            <div className="lg:col-span-5 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-blue-500/20 bg-blue-500/5 text-blue-400 text-[10px] font-bold uppercase tracking-wider">
-                Beta Testing &bull; Closed Early Access
-              </div>
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-lg bg-[#0d0d12] border border-zinc-850 overflow-hidden flex items-center justify-center flex-shrink-0">
-                  <img src="/subscan-icon.png" alt="SubScan Icon" className="w-full h-full object-cover" />
-                </div>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
-                  SubScan
-                </h2>
-              </div>
-              <p className="text-sm text-zinc-400 leading-relaxed">
-                A clean, utility subscription auditor designed to map digital expenditure cycles. Integrates visual charts, renewal timers, and category breakdown rules to secure your device finance records locally.
-              </p>
-
-              {/* Beta Features List */}
-              <div className="space-y-4">
-                <div className="space-y-2">
-                  <p className="text-xs font-bold text-white uppercase tracking-wider">Beta Focus Areas:</p>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-zinc-400">
-                    <li className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                      Subscription Analytics
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                      Expense Tracking
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                      Renewal Alerts
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                      Local Data Isolation
-                    </li>
-                  </ul>
-                </div>
-
-                <div className="p-3.5 rounded-lg border border-[#1f1f27] bg-[#101014] text-[11px] text-zinc-500">
-                  <span className="font-bold text-blue-400 uppercase tracking-wider block mb-1">Upcoming Roadmap:</span>
-                  Push Notifications, Automated Expense warnings, and custom categories.
-                </div>
-              </div>
-
-              <div className="pt-2">
-                <Link
-                  href="/products/subscan"
-                  className="text-xs font-bold text-blue-400 hover:text-blue-300 transition-colors"
-                >
-                  View Beta Information
-                </Link>
-              </div>
-            </div>            {/* SubScan screenshots phone mockup (7 cols) */}
-            <div className="lg:col-span-7 flex flex-col items-center gap-4 w-full">
-              <div className="screenshot-container w-[260px] h-[520px] rounded-3xl overflow-hidden border border-zinc-800 bg-[#0d0d12] flex items-center justify-center relative shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9)]">
-                {/* Thin Bezel Bevel Accent */}
-                <div className="absolute inset-0.5 border border-zinc-850 rounded-[22px] pointer-events-none z-20" />
-                
-                {subscanScreen === "welcome" && <img src="/subscan-screenshot-welcome.png" alt="SubScan Get Started" className="w-full h-full object-cover z-10" />}
-                {subscanScreen === "empty" && <img src="/subscan-screenshot-empty.png" alt="SubScan No Subscriptions" className="w-full h-full object-cover z-10" />}
-                {subscanScreen === "dashboard" && <img src="/subscan-screenshot-dashboard.png" alt="SubScan Dashboard" className="w-full h-full object-cover z-10" />}
-                {subscanScreen === "assistant" && <img src="/subscan-screenshot-assistant.png" alt="SubScan Smart Assistant" className="w-full h-full object-cover z-10" />}
-              </div>
-              
-              {/* Interactive Screen Selector Tabs */}
-              <div className="flex flex-wrap justify-center gap-1.5 p-1 rounded-lg bg-[#101014] border border-zinc-850 text-[9px] font-bold">
-                {[
-                  { id: "welcome", label: "Get Started" },
-                  { id: "empty", label: "Scan Inbox" },
-                  { id: "dashboard", label: "Dashboard" },
-                  { id: "assistant", label: "Smart Assistant" }
-                ].map((tab) => (
-                  <button
-                    key={tab.id}
-                    onClick={() => setSubscanScreen(tab.id)}
-                    type="button"
-                    className={`px-3 py-1 rounded transition-colors ${subscanScreen === tab.id ? "bg-blue-600 text-white" : "text-zinc-400 hover:text-zinc-200"}`}
                   >
                     {tab.label}
                   </button>

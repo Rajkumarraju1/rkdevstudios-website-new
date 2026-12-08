@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/terms", priority: 0.8 },
     { path: "/products/medisave", priority: 0.8 },
     { path: "/products/orbit-music", priority: 0.8 },
-    { path: "/products/subscan", priority: 0.8 },
   ];
 
   return routes.map(({ path, priority }) => ({

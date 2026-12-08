@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "RK Dev Studios",
   description: "Building secure, reliable software products for healthcare, productivity, and digital experiences.",
-  keywords: ["RK Dev Studios", "MediSave", "Orbit Music", "SubScan", "Software Organization"],
+  keywords: ["RK Dev Studios", "MediSave", "Orbit Music", "Software Organization"],
   metadataBase: new URL("https://rkdevstudios.com"),
   icons: {
     icon: "/rk-logo.png",

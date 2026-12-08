@@ -31,12 +31,11 @@ export default function PrivacyPolicy() {
             </h2>
             <p>
               RK Dev Studios develops secure software products for healthcare,
-              music, productivity, and subscription management. Our applications
+              music, and productivity. Our applications
               are designed around privacy, reliability, and long-term user
               trust. This Privacy Policy details how we handle, persist, and
               protect your information across our digital software platforms,
-              including <strong>MediSave</strong>, <strong>Orbit Music</strong>,
-              and <strong>SubScan</strong>.
+              including <strong>MediSave</strong> and <strong>Orbit Music</strong>.
             </p>
           </section>
 
@@ -64,8 +63,8 @@ export default function PrivacyPolicy() {
               </li>
               <li>
                 <strong>Product-Specific Data:</strong> Information required to
-                provide application functionality, such as medication schedules,
-                music library preferences, or subscription tracking data.
+                provide application functionality, such as medication schedules
+                or music library preferences.
               </li>
             </ul>
           </section>
@@ -134,32 +133,6 @@ export default function PrivacyPolicy() {
                   <strong>Advertising:</strong> Banner advertisements are served
                   via Google Mobile Ads (AdMob) with consent controls handled
                   through Google&apos;s User Messaging Platform (UMP).
-                </li>
-              </ul>
-            </div>
-
-            <div className="space-y-3 pt-4">
-              <h3 className="text-sm font-bold text-white uppercase tracking-wider">
-                SubScan (Beta Testing)
-              </h3>
-              <p>
-                SubScan helps users monitor recurring subscriptions and digital
-                service expenses.
-              </p>
-              <ul className="list-disc pl-5 space-y-1.5">
-                <li>
-                  <strong>SMS Message Scanning:</strong> The App reads financial
-                  SMS messages locally on the user&apos;s device to detect
-                  recurring subscription payments.
-                </li>
-                <li>
-                  <strong>Local Analysis:</strong> All analysis of your SMS
-                  messages and financial data happens locally on your device.
-                </li>
-                <li>
-                  <strong>Data Sharing:</strong> Financial information is never
-                  sold to advertisers, marketing platforms, or unrelated third
-                  parties.
                 </li>
               </ul>
             </div>
