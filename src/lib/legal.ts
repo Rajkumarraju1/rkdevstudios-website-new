@@ -5,7 +5,7 @@ export interface LegalSection {
 }
 
 export interface AppLegalEntry {
-  slug: "bricks-breaker" | "craggy-games" | "orbit-music";
+  slug: "bricks-breaker" | "craggy-games" | "medisave" | "orbit-music";
   appName: string;
   packageId: string;
   effectiveDate: string;
@@ -240,6 +240,117 @@ export const LEGAL_APPS: Record<string, AppLegalEntry> = {
         ],
       },
     ],
+  },
+  medisave: {
+    slug: "medisave",
+    appName: "MediSave",
+    packageId: "com.rkdevstudios.medisave",
+    effectiveDate: "December 2026",
+    contactEmail: "rkdevstudios.apps@gmail.com",
+    privacyIntro:
+      "At MediSave by RK Dev Studios, we prioritize the privacy and security of your personal health data. MediSave operates on an offline-first architecture: your medication names, dosages, and compliance logs are stored securely on your local device and transmitted to the cloud only when you sign in or explicitly enable caregiver coordination.",
+    privacySections: [
+      {
+        heading: "1. Information We Collect",
+        paragraphs: [
+          "To provide medication reminders and optional family synchronization, MediSave collects and processes the following information:",
+        ],
+        bullets: [
+          "Authentication Data: Your email address and credentials, authenticated via Firebase Authentication, to identify your active session.",
+          "Local Medication Details: Medication names, dosages, reminder times, and adherence records (TAKEN, MISSED, PENDING) stored in a local Room SQLite database on your device.",
+          "Caregiver Connections: User IDs and accepted connection statuses, used only if you explicitly opt in to sync adherence logs with family members or trusted caregivers.",
+          "FCM Tokens: Firebase Cloud Messaging tokens used strictly to deliver push alerts for missed medication doses or connection invites.",
+        ],
+      },
+      {
+        heading: "2. Device-Level Permissions",
+        paragraphs: [
+          "To function reliably as a medication scheduling assistant and optional pharmacy locator, MediSave uses the following Android permissions:",
+        ],
+        bullets: [
+          "Exact Alarm Permission (USE_EXACT_ALARM / SCHEDULE_EXACT_ALARM): Schedules precise medication reminders that trigger on time even during device standby/doze states.",
+          "Notification Permission (POST_NOTIFICATIONS): Displays daily medication reminders, nudge follow-ups, and caregiver adherence alerts.",
+          "Location Permission (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION): Used only when viewing the nearby pharmacy map screen.",
+        ],
+      },
+      {
+        heading: "3. No Advertising & No Advertising ID",
+        paragraphs: [
+          "MediSave does not integrate Google AdMob or third-party ad networks and explicitly strips Android Advertising ID permissions (AD_ID and ACCESS_ADSERVICES_AD_ID) from its release manifest. No medical details are shared with advertisers or data brokers.",
+        ],
+      },
+      {
+        heading: "4. Secure Cloud Synchronization & Sharing",
+        paragraphs: [
+          "When caregiver connectivity is enabled, adherence logs sync over HTTPS to Firebase Firestore. Strict security rules ensure only accepted and authenticated family connections can read shared adherence updates.",
+        ],
+      },
+      {
+        heading: "5. Data Security, Control & Account Deletion",
+        paragraphs: [
+          "You retain ownership and control over your records. You can permanently delete your MediSave account and cloud data from inside the app or follow our account deletion instructions at https://rkdevstudios.com/legal/medisave/delete-account.",
+          "For general product details or privacy inquiries, visit https://rkdevstudios.com or email rkdevstudios.apps@gmail.com.",
+        ],
+      },
+    ],
+    termsSections: [
+      {
+        heading: "1. Acceptance of Terms",
+        paragraphs: [
+          "By accessing or using MediSave (com.rkdevstudios.medisave) published by RK Dev Studios (https://rkdevstudios.com), you agree to comply with and be bound by these Terms of Service.",
+        ],
+      },
+      {
+        heading: "2. Critical Medical Disclaimer",
+        paragraphs: [
+          "MediSave is solely a scheduling aid and reminder assistant. It does not provide or replace medical advice, physician diagnostics, or prescription instructions. Always consult a qualified healthcare professional regarding dosage, timing, or medical changes.",
+        ],
+      },
+      {
+        heading: "3. Acceptable Use & Account Security",
+        paragraphs: [
+          "You agree to provide accurate registration details and keep your login credentials and connection codes confidential. Any activity performed under your account is your responsibility.",
+        ],
+      },
+      {
+        heading: "4. User Responsibilities & Reminders",
+        paragraphs: [
+          "While MediSave uses exact alarms and background synchronization to maximize reminder reliability, device conditions such as low battery, battery optimization, or restricted background processing can delay notifications. You agree to maintain secondary manual oversight for critical medications.",
+        ],
+      },
+      {
+        heading: "5. Caregiver Sync Opt-In",
+        paragraphs: [
+          "Connecting with caregivers is optional and under your direct control. Sharing and accepting connection codes authorizes designated family members or caregivers to receive adherence updates.",
+        ],
+      },
+      {
+        heading: "6. Limitation of Liability & Service Modifications",
+        paragraphs: [
+          "RK Dev Studios and MediSave are not liable for direct, indirect, incidental, or consequential damages resulting from skipped doses, missed reminder notifications, downtime, or caregiver sync delays. We may update or discontinue features for maintenance, compliance, or stability.",
+        ],
+      },
+    ],
+    deleteAccount: {
+      summary:
+        "You can permanently delete your MediSave account and associated health data directly inside the app or submit a deletion request by email.",
+      whatIsDeleted: [
+        "Your profile and email details from Firebase Authentication",
+        "Your cloud user document, caregiver connections, and pending invitations in Firebase Firestore",
+        "All synced medication reminders, custom slots, adherence logs, and historical records",
+        "All local Room SQLite databases and preference caches on your device when deleted in-app",
+      ],
+      whatStaysOnDevice: [
+        "None — RK Dev Studios does not retain any cloud health data, medication histories, or adherence logs after deletion completes (uninstalling the app also clears any remaining offline files if deletion is requested by email).",
+      ],
+      inAppSteps: [
+        "Open MediSave on your Android device.",
+        "Go to Settings / Account ('Danger Zone') in the app.",
+        "Tap Delete Account and confirm permanent deletion to purge your Firebase Auth account, Firestore records, and local storage.",
+      ],
+      emailInstructions:
+        "If you no longer have the app installed or cannot access your account, email rkdevstudios.apps@gmail.com from your registered email address with the subject 'Delete MediSave Account'. Requests are processed within 7 business days.",
+    },
   },
 };
 
